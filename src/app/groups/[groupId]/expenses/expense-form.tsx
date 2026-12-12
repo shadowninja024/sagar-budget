@@ -1,3 +1,4 @@
+import { guessCategory } from '@/lib/guess-category'
 import { CategorySelector } from '@/components/category-selector'
 import { CurrencySelector } from '@/components/currency-selector'
 import { ExpenseDocumentsInput } from '@/components/expense-documents-input'
