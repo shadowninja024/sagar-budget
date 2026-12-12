@@ -715,6 +715,14 @@ export function ExpenseForm({
                         className="text-base"
                         disabled={true}
                         {...field}
+
+                        onChange={(e) => {
+  field.onChange(e)
+  const name = guessCategory(e.target.value)
+  const match = categories.find((c) => c.name === name)
+  if (match) form.setValue('category', match.id)
+}}
+                        
                         placeholder={group.currency}
                       />
                     )}
