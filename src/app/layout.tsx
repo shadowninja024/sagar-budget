@@ -118,12 +118,19 @@ function Content({ children }: { children: React.ReactNode }) {
     bottom: 8,
     left: "50%",
     transform: "translateX(-50%)",
-    fontSize: 12,
-    opacity: 0.7,
-    whiteSpace: "nowrap",
   }}
 >
-  Made with ♥️ by Sagar
+  <svg width="160" height="20">
+    <text x="50%" y="14" textAnchor="middle" fontSize="12" fill="currentColor">
+      Made with ♥️ Sagar
+      <animate
+        attributeName="opacity"
+        values="0.7;0;0.7"
+        dur="4s"
+        repeatCount="indefinite"
+      />
+    </text>
+  </svg>
 </footer>
       
       <Toaster />
