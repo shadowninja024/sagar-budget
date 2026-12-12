@@ -313,6 +313,15 @@ export function ExpenseForm({
           },
   })
   const [isCategoryLoading, setCategoryLoading] = useState(false)
+
+  const title = form.watch('title')
+  useEffect(() => {
+    if (expense) return
+    const name = guessCategory(String(title ?? ''))
+    const found = categories.find((c) => c.name === name)
+    if (found) form.setValue('category', found.id)
+  }, [title, expense, categories, form])
+  
   const activeUserId = useActiveUser(group.id)
   const sendEvent = useAnalytics()
 
