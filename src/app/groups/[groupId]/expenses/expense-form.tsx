@@ -716,7 +716,9 @@ export function ExpenseForm({
                         disabled={true}
                         {...field}
 
-                        onChange={(e) => {
+          
+  
+  onChange={(e) => {
   field.onChange(e)
   const name = guessCategory(e.target.value)
   const match = categories.find((c) => c.name === name)
