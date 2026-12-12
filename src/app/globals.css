@@ -145,3 +145,49 @@ main {
 @media (prefers-reduced-motion: reduce) {
   body::before, main, .landing-header { animation: none; }
 }
+
+
+/* ===== Futuristic header ===== */
+header {
+  background: hsl(var(--background) / 0.55);
+  backdrop-filter: blur(16px);
+  border-bottom: none;
+  box-shadow: 0 4px 30px hsl(var(--primary) / 0.25);
+}
+
+/* moving neon line */
+header::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #ff3355, #8b5cf6, #ff3355, transparent);
+  background-size: 200% 100%;
+  animation: neon 4s linear infinite;
+}
+
+/* glowing logo */
+header h1 {
+  filter: drop-shadow(0 0 8px hsl(var(--primary) / 0.7));
+}
+
+/* menu hover */
+header nav a,
+header nav button {
+  transition: text-shadow 0.3s, transform 0.2s;
+}
+header nav a:hover,
+header nav button:hover {
+  text-shadow: 0 0 10px #ff3355;
+  transform: translateY(-1px);
+}
+
+@keyframes neon {
+  from { background-position: 200% 0; }
+  to { background-position: 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  header::after { animation: none; }
+}
