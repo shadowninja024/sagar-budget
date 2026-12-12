@@ -136,7 +136,7 @@ function Content({ children }: { children: React.ReactNode }) {
                 ),
                 source: (txt) => (
                   <a
-                    href="https://github.com/spliit-app/spliit/graphs/contributors"
+                    href=""
                     target="_blank"
                     rel="noopener"
                   >
