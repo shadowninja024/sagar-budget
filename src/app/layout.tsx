@@ -1,3 +1,4 @@
+import { SoundEffects } from '@/components/sound-effects'
 import { ApplePwaSplash } from '@/app/apple-pwa-splash'
 import { LocaleSwitcher } from '@/components/locale-switcher'
 import { ProgressBar } from '@/components/progress-bar'
@@ -120,7 +121,7 @@ function Content({ children }: { children: React.ReactNode }) {
       </header>
 
       <div className="pt-16 flex-1 flex flex-col">{children}</div>
-
+<SoundEffects />
  
       
       <Toaster />
