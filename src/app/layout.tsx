@@ -121,26 +121,7 @@ function Content({ children }: { children: React.ReactNode }) {
 
       <div className="pt-16 flex-1 flex flex-col">{children}</div>
 
-      <footer
-  style={{
-    position: "fixed",
-    bottom: 8,
-    left: "50%",
-    transform: "translateX(-50%)",
-  }}
->
-  <svg width="160" height="20">
-    <text x="50%" y="14" textAnchor="middle" fontSize="12" fill="currentColor">
-      Made with ♥️ by Sagar
-      <animate
-        attributeName="opacity"
-        values="0.7;0;0.7"
-        dur="4s"
-        repeatCount="indefinite"
-      />
-    </text>
-  </svg>
-</footer>
+ 
       
       <Toaster />
     </TRPCProvider>
