@@ -27,11 +27,11 @@ export async function generateMetadata(): Promise<Metadata> {
       template: '%s · Spliit',
     },
     description:
-      'Spliit is a minimalist web application to share expenses with friends and family. No ads, no account, no problem.',
+      'Spliit is a minimalist web application to share expenses with friends and family.',
     openGraph: {
       title: t('metaTitle'),
       description:
-        'Spliit is a minimalist web application to share expenses with friends and family. No ads, no account, no problem.',
+        'Spliit is a minimalist web application to share expenses with friends and family.',
       images: `/banner.png`,
       type: 'website',
       url: '/',
@@ -43,7 +43,7 @@ export async function generateMetadata(): Promise<Metadata> {
       images: `/banner.png`,
       title: t('metaTitle'),
       description:
-        'Spliit is a minimalist web application to share expenses with friends and family. No ads, no account, no problem.',
+        'Spliit is a minimalist web application to share expenses with friends and family.',
     },
     appleWebApp: {
       capable: true,
