@@ -79,14 +79,23 @@ function Content({ children }: { children: React.ReactNode }) {
           href="/"
         >
           <h1>
-            <Image
-              src="/logo-with-text.png"
-              className="m-1 h-auto w-auto"
-              width={(35 * 522) / 180}
-              height={35}
-              alt="Spliit"
-            />
-          </h1>
+  <svg
+    className="m-1"
+    width={151}
+    height={35}
+    role="img"
+    aria-label="Sagar-budget"
+  >
+    <image href="/logo.png" width={151} height={35}>
+      <animate
+        attributeName="opacity"
+        values="1;0;1"
+        dur="4s"
+        repeatCount="indefinite"
+      />
+    </image>
+  </svg>
+</h1>
         </Link>
         <div role="navigation" aria-label="Menu" className="flex">
           <ul className="flex items-center text-sm">
