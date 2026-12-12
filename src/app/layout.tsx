@@ -112,6 +112,19 @@ function Content({ children }: { children: React.ReactNode }) {
 
       <div className="pt-16 flex-1 flex flex-col">{children}</div>
 
+      <footer
+  style={{
+    position: "fixed",
+    bottom: 8,
+    left: "50%",
+    transform: "translateX(-50%)",
+    fontSize: 12,
+    opacity: 0.7,
+    whiteSpace: "nowrap",
+  }}
+>
+  Made with ♥️ by Sagar
+</footer>
       
       <Toaster />
     </TRPCProvider>
