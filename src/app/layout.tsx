@@ -134,15 +134,7 @@ function Content({ children }: { children: React.ReactNode }) {
                     {txt}
                   </a>
                 ),
-                source: (txt) => (
-                  <a
-                    href=""
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    {txt}
-                  </a>
-                ),
+                
               })}
             </span>
           </div>
